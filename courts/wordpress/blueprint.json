@@ -1,0 +1,52 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "meta": {
+    "title": "St. Florian County Clerk – WordPress demo",
+    "description": "Court Website Starter Kit by LegalAtoms. St. Florian County is fictional.",
+    "author": "LegalAtoms"
+  },
+  "landingPage": "/",
+  "preferredVersions": {
+    "php": "8.3",
+    "wp": "latest"
+  },
+  "features": {
+    "networking": true
+  },
+  "steps": [
+    {
+      "step": "login",
+      "username": "admin",
+      "password": "password"
+    },
+    {
+      "step": "setSiteOptions",
+      "options": {
+        "blogname": "St. Florian County Clerk",
+        "blogdescription": "Eleanor M. Hart, Clerk of the Circuit Court & Comptroller",
+        "permalink_structure": "/%postname%/"
+      }
+    },
+    {
+      "step": "installTheme",
+      "themeData": {
+        "resource": "url",
+        "url": "https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/stflorian-clerk.zip"
+      },
+      "options": {
+        "activate": true
+      }
+    },
+    {
+      "step": "importWxr",
+      "file": {
+        "resource": "url",
+        "url": "https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/st-florian-clerk-wordpress.xml"
+      }
+    },
+    {
+      "step": "runPHP",
+      "code": "<?php\nrequire_once '/wordpress/wp-load.php';\n$home = untrailingslashit( home_url() );\n\n// Remove WordPress's sample content.\nforeach ( array( 1, 2, 3 ) as $id ) {\n\t$p = get_post( $id );\n\tif ( $p && in_array( $p->post_name, array( 'hello-world', 'sample-page', 'privacy-policy' ), true ) ) {\n\t\twp_delete_post( $id, true );\n\t}\n}\n\n// Root-relative links in the import assume the site sits at the domain root.\n// Playground serves the site under a sub-path, so make them absolute.\n$ids = get_posts( array( 'post_type' => array( 'page', 'post' ), 'numberposts' => -1, 'fields' => 'ids', 'post_status' => 'any' ) );\nforeach ( $ids as $id ) {\n\t$c = get_post_field( 'post_content', $id );\n\t$n = str_replace( 'href=\"/', 'href=\"' . $home . '/', $c );\n\tif ( $n !== $c ) {\n\t\twp_update_post( array( 'ID' => $id, 'post_content' => wp_slash( $n ) ) );\n\t}\n}\n\n// Header menu.\n$l = function ( $label, $path ) use ( $home ) {\n\t$page = get_page_by_path( trim( $path, '/' ) );\n\t$id   = $page ? $page->ID : 0;\n\treturn sprintf( '<!-- wp:navigation-link {\"label\":\"%s\",\"type\":\"page\",\"id\":%d,\"url\":\"%s\",\"kind\":\"post-type\"} /-->', esc_attr( $label ), $id, esc_url( $home . $path ) );\n};\n$about = get_page_by_path( 'about' );\n$nav   = $l( 'Services', '/services/' )\n\t. sprintf( '<!-- wp:navigation-submenu {\"label\":\"About\",\"type\":\"page\",\"id\":%d,\"url\":\"%s\",\"kind\":\"post-type\"} -->', $about ? $about->ID : 0, esc_url( $home . '/about/' ) )\n\t. $l( 'About the Clerk’s Job', '/about/' ) . $l( 'The role of the Clerk', '/about/role-of-the-clerk/' ) . $l( 'Meet the Clerk', '/about/meet-the-clerk/' )\n\t. $l( 'Departments', '/about/departments/' ) . $l( 'Comptroller', '/comptroller/' ) . $l( 'Locations', '/locations/' )\n\t. '<!-- /wp:navigation-submenu -->'\n\t. $l( 'Court schedule', '/court-schedule/' ) . $l( 'News', '/news/' ) . $l( 'Events', '/events/' );\nwp_insert_post( array( 'post_type' => 'wp_navigation', 'post_status' => 'publish', 'post_title' => 'Clerk main menu', 'post_content' => $nav ) );\n\n// Front page.\n$front = get_page_by_path( 'home' );\nif ( $front ) {\n\tupdate_option( 'show_on_front', 'page' );\n\tupdate_option( 'page_on_front', $front->ID );\n}\nflush_rewrite_rules();\n"
+    }
+  ]
+}
