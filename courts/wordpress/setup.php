@@ -28,12 +28,15 @@ $l = function ( $label, $path ) use ( $home ) {
 	return sprintf( '<!-- wp:navigation-link {"label":"%s","type":"page","id":%d,"url":"%s","kind":"post-type"} /-->', esc_attr( $label ), $id, esc_url( $home . $path ) );
 };
 $about = get_page_by_path( 'about' );
-$nav   = $l( 'Services', '/services/' )
+$svc   = get_page_by_path( 'services' );
+$nav   = sprintf( '<!-- wp:navigation-submenu {"label":"What would you like to do?","type":"page","id":%d,"url":"%s","kind":"post-type"} -->', $svc ? $svc->ID : 0, esc_url( $home . '/services/' ) )
+	. $l( 'Look up the court schedule', '/court-schedule/' ) . $l( 'Get help with papers I was served', '/services/get-help-with-papers-i-was-served/' ) . $l( 'Start a court case', '/services/start-a-court-case/' ) . $l( 'Work on my court case', '/services/work-on-my-court-case/' ) . $l( 'Criminal cases', '/services/criminal-cases/' ) . $l( 'Search records and get copies', '/services/search-records-and-get-copies/' ) . $l( 'Pay online', '/services/pay-online/' ) . $l( 'Traffic and parking', '/services/traffic-and-parking/' ) . $l( 'Respond to jury duty', '/services/respond-to-jury-duty/' ) . $l( 'Home and property', '/services/home-and-property/' ) . $l( 'Marriage, passports and permits', '/services/marriage-passports-and-permits/' ) . $l( 'Visit or contact us', '/services/visit-or-contact-us/' ) . $l( 'All services', '/services/' )
+	. '<!-- /wp:navigation-submenu -->'
 	. sprintf( '<!-- wp:navigation-submenu {"label":"About","type":"page","id":%d,"url":"%s","kind":"post-type"} -->', $about ? $about->ID : 0, esc_url( $home . '/about/' ) )
 	. $l( 'About the Clerk’s Job', '/about/' ) . $l( 'The role of the Clerk', '/about/role-of-the-clerk/' ) . $l( 'Meet the Clerk', '/about/meet-the-clerk/' )
 	. $l( 'Departments', '/about/departments/' ) . $l( 'Comptroller', '/comptroller/' ) . $l( 'Locations', '/locations/' )
 	. '<!-- /wp:navigation-submenu -->'
-	. $l( 'Court schedule', '/court-schedule/' ) . $l( 'News', '/news/' ) . $l( 'Events', '/events/' );
+	. $l( 'News', '/news/' ) . $l( 'Events', '/events/' );
 wp_insert_post( array( 'post_type' => 'wp_navigation', 'post_status' => 'publish', 'post_title' => 'Clerk main menu', 'post_content' => $nav ) );
 
 // Front page.
