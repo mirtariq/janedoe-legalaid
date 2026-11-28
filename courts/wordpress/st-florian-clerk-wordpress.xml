@@ -1276,26 +1276,14 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"sf-band","align":"full","layout":{"type":"constrained","contentSize":"1180px"}} -->
-<div class="wp-block-group alignfull sf-band"><!-- wp:heading -->
-<h2 class="wp-block-heading">Newsroom</h2>
-<!-- /wp:heading -->
-
-<!-- wp:query {"queryId":2,"query":{"perPage":3,"postType":"post","order":"desc","orderBy":"date","inherit":false},"className":"sf-news","layout":{"type":"default"}} -->
-<div class="wp-block-query sf-news"><!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
-<!-- wp:post-featured-image {"isLink":true} /-->
-<!-- wp:post-date /-->
-<!-- wp:post-title {"level":3,"isLink":true} /-->
-<!-- wp:post-excerpt {"excerptLength":22} /-->
-<!-- /wp:post-template --></div>
-<!-- /wp:query -->
-
-<!-- wp:paragraph -->
-<p class="sf-more"><a href="/news/">All news</a></p>
-<!-- /wp:paragraph -->
-
-</div>
-<!-- /wp:group -->
+<!-- wp:html -->
+<div class="sfx"><section class="band" id="sfx-news">
+  <div class="wrap">
+    <div class="nhead"><h2>Newsroom</h2><a class="nall" href="/news/">All news ›</a></div>
+    <div id="newsgrid"><div class="nhomegrid"><a class="ncard nlead" href="/self-help-guides/"><div class="nimg"><img src="https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/img/stflorian-news-dana.jpg" alt="" loading="lazy"></div><div class="ntext"><span class="ncat">News release · Nov 18, 2026</span><h3>New step-by-step guides help people go to court without a lawyer</h3><p>Plain-language guides now cover dozens of common case types, from evictions to name changes, with links to the right forms.</p><span class="ntags"><span>Self-help</span><span>Courts</span></span></div></a><div class="nstack"><a class="ncard" href="/thanksgiving-closures/"><div class="nimg"><img src="https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/img/stflorian-news-clerk.jpg" alt="" loading="lazy"></div><div class="ntext"><span class="ncat">Notice · Nov 20, 2026</span><h3>Offices closed November 26 and 27 for Thanksgiving</h3><span class="ntags"><span>Closures</span></span></div></a><a class="ncard" href="/jury-scam/"><div class="nimg"><img src="https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/img/stflorian-news-marcus.jpg" alt="" loading="lazy"></div><div class="ntext"><span class="ncat">Alert · Nov 12, 2026</span><h3>Residents report jury duty scam calls</h3><span class="ntags"><span>Jury duty</span><span>Scams</span></span></div></a></div></div><div class="nlower solo"><div class="nmorelist"><h3 class="nmh">More news</h3><a class="nrow" href="/passport-saturday/"><div class="nthumb"><img src="https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/img/stflorian-news-margaret.jpg" alt="" loading="lazy"></div><div><span class="ncat">Event · November 5, 2026</span><h3>Passport Saturday on December 12</h3><p>Apply for a passport without taking time off work. Walk-ins welcome from 9 a.m. to 1 p.m.</p><span class="ntags"><span>Passports</span><span>Community</span></span></div></a><a class="nrow" href="/annual-report/"><div class="nthumb"><img src="https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/img/stflorian-news-books.jpg" alt="" loading="lazy"></div><div><span class="ncat">News release · September 30, 2026</span><h3>Clerk publishes annual financial report</h3><p>The report shows how county funds were collected, invested and spent in the last fiscal year.</p><span class="ntags"><span>Finance</span><span>Transparency</span></span></div></a></div></div></div>
+  </div>
+</section></div>
+<!-- /wp:html -->
 
 <!-- wp:group {"className":"sf-band sf-grey","align":"full","layout":{"type":"constrained","contentSize":"1180px"}} -->
 <div class="wp-block-group alignfull sf-band sf-grey"><!-- wp:html -->
@@ -1305,37 +1293,24 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"sf-band sf-clerk","align":"full","layout":{"type":"constrained","contentSize":"1180px"}} -->
-<div class="wp-block-group alignfull sf-band sf-clerk"><!-- wp:columns -->
-<div class="wp-block-columns"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:image {"sizeSlug":"large"} -->
-<figure class="wp-block-image size-large"><img src="https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/img/stflorian-clerk.jpg" alt="Clerk Eleanor M. Hart"/></figure>
-<!-- /wp:image -->
-
-</div>
-<!-- /wp:column -->
-
-<!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading -->
-<h2 class="wp-block-heading">Meet the Clerk</h2>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p><strong>Thank you for visiting. Whether you are here for a court case, a public record or jury service, our team is ready to help.</strong></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p class="sf-more"><a href="/about/meet-the-clerk/">Read Clerk Hart’s welcome</a></p>
-<!-- /wp:paragraph -->
-
-</div>
-<!-- /wp:column -->
-
-</div>
-<!-- /wp:columns -->
-
-</div>
-<!-- /wp:group -->
+<!-- wp:html -->
+<div class="sfx"><section class="band" id="sfx-clerk">
+  <div class="wrap">
+    <div class="clerk">
+      <figure class="frame clerkpic"><img id="clerkimg2" alt="Clerk Eleanor M. Hart" width="280" height="350" src="https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/img/stflorian-clerk.jpg"><figcaption>Eleanor M. Hart<span>Clerk of the Circuit Court &amp; Comptroller</span></figcaption></figure>
+      <div>
+        <h2>Meet the Clerk</h2>
+        <p class="lede">Thank you for visiting. Whether you are here for a court case, a public record or jury service, our team is ready to help.</p>
+        <p>Clerk Eleanor M. Hart was elected in 2020 and re-elected in 2024. Before taking office she served as a deputy clerk in the family and civil divisions, where she launched the county’s first walk-in self-help desk. Her priorities are plain-language service, online access to records, and careful stewardship of public funds.</p>
+        <p>“Every person who comes to the courthouse, with a lawyer or without one, deserves clear information and a respectful welcome. This website is one more way we keep that promise.”</p>
+        <p class="sig">Eleanor M. Hart</p>
+      </div>
+    </div>
+    <h3 class="teamh">Leadership team</h3>
+    <div class="team" id="team"><figure class="frame"><img src="https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/img/stflorian-team0.jpg" alt="Portrait of Marcus J. Bell" width="400" height="500"><figcaption>Marcus J. Bell<span>Chief Deputy Clerk</span></figcaption></figure><figure class="frame"><img src="https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/img/stflorian-team1.jpg" alt="Portrait of Dana L. Ruiz" width="400" height="500"><figcaption>Dana L. Ruiz<span>Director of Court Services</span></figcaption></figure><figure class="frame"><img src="https://mirtariq.github.io/janedoe-legalaid/courts/wordpress/img/stflorian-team2.jpg" alt="Portrait of Margaret A. Lowell" width="400" height="500"><figcaption>Margaret A. Lowell<span>Director of Official Records</span></figcaption></figure></div>
+  </div>
+</section></div>
+<!-- /wp:html -->
 
 <!-- wp:group {"className":"sf-band sf-grey","align":"full","layout":{"type":"constrained","contentSize":"1180px"}} -->
 <div class="wp-block-group alignfull sf-band sf-grey"><!-- wp:heading -->
@@ -1429,45 +1404,68 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:group {"className":"sf-band sf-navyband","align":"full","layout":{"type":"constrained","contentSize":"1180px"}} -->
-<div class="wp-block-group alignfull sf-band sf-navyband"><!-- wp:heading -->
-<h2 class="wp-block-heading">Visit us</h2>
-<!-- /wp:heading -->
+<!-- wp:html -->
+<div class="sfx"><section class="band" id="sfx-numbers">
+  <div class="wrap">
+    <div class="nhead"><h2>By the numbers</h2><span class="note" style="margin:0">Fiscal year 2026 · sample figures</span></div>
+    <div class="bynum"><div><b>312K</b><span>Court filings</span></div><div><b>185K</b><span>Documents recorded</span></div><div><b>41K</b><span>Jurors summoned</span></div><div><b>68%</b><span>Payments made online</span></div><div><b>3,420</b><span>Marriage licenses issued</span></div><div><b>9,800</b><span>Passport applications</span></div><div><b>22K</b><span>Self-help visits</span></div><div><b>1,950</b><span>Public records requests</span></div></div>
+  </div>
+</section></div>
+<!-- /wp:html -->
 
-<!-- wp:paragraph -->
-<p>Six Clerk’s offices across St. Florian County.</p>
-<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div class="sfx"><section class="band grey" id="sfx-locations">
+  <div class="wrap">
+    <div class="nhead"><h2>Court locations</h2><a class="nall" href="/locations/">Visiting the courthouse ›</a></div>
+    <p class="lede">Six Clerk’s offices across St. Florian County, with their hours. Select a number on the map to find an office.</p>
+    <div class="locwrap"><div class="locmap" id="locmap"><svg viewBox="0 0 420 380" role="img" aria-labelledby="maptitle"><title id="maptitle">Map of St. Florian County showing towns and Clerk’s office locations</title>
+ <rect width="420" height="380" class="sea"></rect>
+ <path class="land" d="M40 40 L345 32 L352 70 L340 110 L350 150 L338 190 L346 230 L330 270 L322 320 L300 352 L60 352 L48 300 L56 250 L36 200 L50 150 L38 100 Z"></path>
+ <path class="lake" d="M120 248c14-16 46-18 58-4 10 14-4 34-28 36-22 2-42-14-30-32z"></path>
+ <path class="road" d="M60 200 C150 190 220 210 340 205"></path><path class="road" d="M300 40 C305 120 295 260 305 350"></path><path class="road minor" d="M168 82 C200 120 250 170 300 205"></path>
+ <text x="382" y="200" class="seal" transform="rotate(90 382 200)">ATLANTIC OCEAN</text><text x="150" y="268" class="laket">Lake Verity</text>
+ <g class="cmp"><path d="M392 30l6 16-6-4-6 4z"></path><text x="392" y="60" text-anchor="middle">N</text></g>
+ <g class="town"><circle cx="300" cy="205" r="4"></circle><text x="312" y="181">St. Florian</text><text x="312" y="194" class="seat">county seat</text></g><g class="town"><circle cx="318" cy="78" r="3"></circle><text x="332" y="82">Marlow Bay</text></g><g class="town"><circle cx="120" cy="176" r="3"></circle><text x="134" y="180">Cypress Hollow</text></g><g class="town"><circle cx="168" cy="82" r="3"></circle><text x="182" y="86">Avalon Ridge</text></g><g class="town"><circle cx="304" cy="326" r="3"></circle><text x="318" y="330">Pelican Key</text></g><g class="town"><circle cx="190" cy="292" r="3"></circle><text x="204" y="296">Sawgrass</text></g><g class="pin on" data-loc="main" tabindex="0" role="button" aria-label="Main Courthouse, St. Florian"><circle cx="300" cy="205" r="11"></circle><text x="300" y="209" text-anchor="middle">1</text></g><g class="pin" data-loc="justice" tabindex="0" role="button" aria-label="Justice Center, St. Florian"><circle cx="322" cy="232" r="11"></circle><text x="322" y="236" text-anchor="middle">2</text></g><g class="pin" data-loc="admin" tabindex="0" role="button" aria-label="Administration Building, St. Florian"><circle cx="276" cy="224" r="11"></circle><text x="276" y="228" text-anchor="middle">3</text></g><g class="pin" data-loc="north" tabindex="0" role="button" aria-label="North County Courthouse, Marlow Bay"><circle cx="318" cy="78" r="11"></circle><text x="318" y="82" text-anchor="middle">4</text></g><g class="pin" data-loc="west" tabindex="0" role="button" aria-label="West County Service Center, Cypress Hollow"><circle cx="120" cy="176" r="11"></circle><text x="120" y="180" text-anchor="middle">5</text></g><g class="pin" data-loc="juvenile" tabindex="0" role="button" aria-label="Juvenile Justice Center, Avalon Ridge"><circle cx="168" cy="82" r="11"></circle><text x="168" y="86" text-anchor="middle">6</text></g></svg></div><ol class="loclist" id="loclist"><li class="lcard on" id="loc-main" data-loc="main"><span class="lnum">1</span><div><b><a class="lnk" href="/locations/main-courthouse/">Main Courthouse</a></b><span>100 Courthouse Square, St. Florian</span><small>Circuit and county court, family, probate, civil filings, self-help center</small><span class="lhrs"><b>Hours</b> Mon–Fri 8:30 a.m.–4:30 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m.</span><small>(555) 010-2400</small></div></li><li class="lcard" id="loc-justice" data-loc="justice"><span class="lnum">2</span><div><b><a class="lnk" href="/locations/justice-center/">Justice Center</a></b><span>250 Justice Way, St. Florian</span><small>Criminal and traffic court, bonds, payments</small><span class="lhrs"><b>Hours</b> Mon–Fri 8:30 a.m.–4:30 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m.</span><small>(555) 010-2440</small></div></li><li class="lcard" id="loc-admin" data-loc="admin"><span class="lnum">3</span><div><b><a class="lnk" href="/locations/administration-building/">Administration Building</a></b><span>2300 Commerce Avenue, St. Florian</span><small>Recording, marriage licenses, passports, finance</small><span class="lhrs"><b>Hours</b> Mon–Fri 8:30 a.m.–4:30 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m. · Passports by appointment</span><small>(555) 010-2510</small></div></li><li class="lcard" id="loc-north" data-loc="north"><span class="lnum">4</span><div><b><a class="lnk" href="/locations/north-county-courthouse/">North County Courthouse</a></b><span>40 Harbor Road, Marlow Bay</span><small>County civil, small claims, traffic, payments, passports</small><span class="lhrs"><b>Hours</b> Mon–Fri 8:30 a.m.–4:30 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m.</span><small>(555) 010-2600</small></div></li><li class="lcard" id="loc-west" data-loc="west"><span class="lnum">5</span><div><b><a class="lnk" href="/locations/west-county-service-center/">West County Service Center</a></b><span>9 Palm Lane, Cypress Hollow</span><small>Payments, marriage licenses, recording drop-off</small><span class="lhrs"><b>Hours</b> Tue–Thu 9 a.m.–4 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m.</span><small>(555) 010-2700</small></div></li><li class="lcard" id="loc-juvenile" data-loc="juvenile"><span class="lnum">6</span><div><b><a class="lnk" href="/locations/juvenile-justice-center/">Juvenile Justice Center</a></b><span>700 Ridge Parkway, Avalon Ridge</span><small>Juvenile delinquency and dependency</small><span class="lhrs"><b>Hours</b> Mon–Fri 8 a.m.–5 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m.</span><small>(555) 010-2480</small></div></li></ol></div>
+  </div>
+</section></div>
+<!-- /wp:html -->
 
-<!-- wp:group {"className":"sf-cards-grid","layout":{"type":"grid","columnCount":3,"minimumColumnWidth":null}} -->
-<div class="wp-block-group sf-cards-grid"><!-- wp:paragraph -->
-<p><strong><a href="/locations/main-courthouse/">Main Courthouse</a></strong><br>100 Courthouse Square, St. Florian<br>Mon–Fri 8:30 a.m.–4:30 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m.</p>
-<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div class="sfx"><section class="band" id="sfx-visit">
+  <div class="wrap">
+    <h2>Visiting the courthouse</h2>
+    <p class="lede">Plan ahead so you arrive on time and ready for your hearing.</p>
+    <div class="two">
+      <div><h3>Security screening</h3><p>Everyone passes through security at the entrance. Allow at least 30 minutes, and leave weapons, sharp objects and large bags at home.</p></div>
+      <div><h3>Parking and directions</h3><p>The courthouse is at 100 Courthouse Square. Public parking is available in the county garage across the street.</p></div>
+      <div><h3>Interpreters</h3><p>Interpreters are arranged by the judicial circuit’s court administration. Ask as soon as you get your hearing date.</p></div>
+      <div><h3>Disability accommodations</h3><p>If you have a disability and need an accommodation to take part in a court proceeding, contact the judicial circuit’s ADA coordinator at least 7 days before your court date.</p></div>
+      <div><h3>Remote hearings</h3><p>Some hearings take place by video. Your notice of hearing will say whether you appear in person or online, and how to join.</p></div>
+      <div><h3>What to bring</h3><p>Bring your case number, a photo ID, copies of the papers you filed or received, and any evidence or witnesses for your hearing.</p></div>
+    </div>
+  </div>
+</section></div>
+<!-- /wp:html -->
 
-<!-- wp:paragraph -->
-<p><strong><a href="/locations/justice-center/">Justice Center</a></strong><br>250 Justice Way, St. Florian<br>Mon–Fri 8:30 a.m.–4:30 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m.</p>
-<!-- /wp:paragraph -->
+<!-- wp:html -->
+<div class="sfx"><section class="band fteaser" id="sfx-transparency-home">
+  <div class="wrap ftin">
+    <div><h2>Where your tax dollars go</h2><p>As county comptroller, the Clerk reports how St. Florian County collects, invests and spends public money.</p><a class="btn solid" href="/comptroller/transparency/">Open the transparency dashboard</a></div>
+    <div class="ftk"><div><b>$1.21B</b><span>Revenue, FY 2026</span></div><div><b>$1.17B</b><span>Spending, FY 2026</span></div><div><b>6.2 days</b><span>Average time to pay vendors</span></div></div>
+  </div>
+</section></div>
+<!-- /wp:html -->
 
-<!-- wp:paragraph -->
-<p><strong><a href="/locations/administration-building/">Administration Building</a></strong><br>2300 Commerce Avenue, St. Florian<br>Mon–Fri 8:30 a.m.–4:30 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m. · Passports by appointment</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><strong><a href="/locations/north-county-courthouse/">North County Courthouse</a></strong><br>40 Harbor Road, Marlow Bay<br>Mon–Fri 8:30 a.m.–4:30 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><strong><a href="/locations/west-county-service-center/">West County Service Center</a></strong><br>9 Palm Lane, Cypress Hollow<br>Tue–Thu 9 a.m.–4 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><strong><a href="/locations/juvenile-justice-center/">Juvenile Justice Center</a></strong><br>700 Ridge Parkway, Avalon Ridge<br>Mon–Fri 8 a.m.–5 p.m. · Closed for lunch 11:30 a.m.–12:30 p.m.</p>
-<!-- /wp:paragraph -->
-
-</div>
-<!-- /wp:group -->
-
-</div>
-<!-- /wp:group -->
+<!-- wp:html -->
+<div class="sfx"><section class="band grey" id="sfx-connect">
+  <div class="wrap">
+    <h2>Stay connected</h2>
+    <p class="lede">Follow the Clerk’s office for closures, scam alerts, events and job openings.</p>
+    <div class="stiles"><a class="stile" href="#" aria-label="St. Florian County Clerk on Facebook"><span class="sico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z" fill="currentColor"></path></svg></span><b>Facebook</b><span>News, closures and service updates</span><em>Follow ›</em></a><a class="stile" href="#" aria-label="St. Florian County Clerk on X"><span class="sico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l6.6 8.8L4.3 20h2.2l5.2-5.8L16 20h4l-6.9-9.2L19 4h-2.2l-4.8 5.3L8 4z" fill="currentColor"></path></svg></span><b>X</b><span>Quick alerts and courthouse notices</span><em>Follow ›</em></a><a class="stile" href="#" aria-label="St. Florian County Clerk on Instagram"><span class="sico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4.5" fill="none" stroke="currentColor" stroke-width="2"></rect><circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="2"></circle><circle cx="16.8" cy="7.2" r="1.2" fill="currentColor"></circle></svg></span><b>Instagram</b><span>Photos from events and the community</span><em>Follow ›</em></a><a class="stile" href="#" aria-label="St. Florian County Clerk on LinkedIn"><span class="sico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9h3v10H5zM6.5 4.5a1.75 1.75 0 1 1 0 3.5 1.75 1.75 0 0 1 0-3.5zM10 9h2.9v1.4c.5-.9 1.6-1.6 3.1-1.6 3 0 3.5 1.9 3.5 4.4V19h-3v-5.2c0-1.2 0-2.6-1.6-2.6s-1.9 1.2-1.9 2.5V19h-3z" fill="currentColor"></path></svg></span><b>LinkedIn</b><span>Careers and office news</span><em>Follow ›</em></a><a class="stile" href="#" aria-label="St. Florian County Clerk on Nextdoor"><span class="sico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.5L12 5l8 6.5M7 10v9h4v-5h2v5h4v-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"></path></svg></span><b>Nextdoor</b><span>Neighborhood alerts and scam warnings</span><em>Follow ›</em></a></div>
+    <p class="note">Sample accounts. Replace each link with your office’s own page.</p>
+  </div>
+</section></div>
+<!-- /wp:html -->
 
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -2830,7 +2828,11 @@
 
 <!-- wp:columns {"className":"sf-cards"} -->
 <div class="wp-block-columns sf-cards"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<div class="wp-block-column"><!-- wp:html -->
+<span class="sf-roleic sf-ri-0" aria-hidden="true"></span>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Clerk of the Circuit and County Courts</h3>
 <!-- /wp:heading -->
 
@@ -2890,7 +2892,11 @@
 <!-- /wp:column -->
 
 <!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<div class="wp-block-column"><!-- wp:html -->
+<span class="sf-roleic sf-ri-1" aria-hidden="true"></span>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">County Recorder</h3>
 <!-- /wp:heading -->
 
@@ -2938,7 +2944,11 @@
 
 <!-- wp:columns {"className":"sf-cards"} -->
 <div class="wp-block-columns sf-cards"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<div class="wp-block-column"><!-- wp:html -->
+<span class="sf-roleic sf-ri-2" aria-hidden="true"></span>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Clerk to the Board of County Commissioners</h3>
 <!-- /wp:heading -->
 
@@ -2982,7 +2992,11 @@
 <!-- /wp:column -->
 
 <!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<div class="wp-block-column"><!-- wp:html -->
+<span class="sf-roleic sf-ri-3" aria-hidden="true"></span>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">County Comptroller and Treasurer</h3>
 <!-- /wp:heading -->
 
@@ -3030,7 +3044,11 @@
 
 <!-- wp:columns {"className":"sf-cards"} -->
 <div class="wp-block-columns sf-cards"><!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<div class="wp-block-column"><!-- wp:html -->
+<span class="sf-roleic sf-ri-4" aria-hidden="true"></span>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">County Auditor</h3>
 <!-- /wp:heading -->
 
@@ -3070,7 +3088,11 @@
 <!-- /wp:column -->
 
 <!-- wp:column -->
-<div class="wp-block-column"><!-- wp:heading {"level":3} -->
+<div class="wp-block-column"><!-- wp:html -->
+<span class="sf-roleic sf-ri-5" aria-hidden="true"></span>
+<!-- /wp:html -->
+
+<!-- wp:heading {"level":3} -->
 <h3 class="wp-block-heading">Other public services</h3>
 <!-- /wp:heading -->
 
@@ -3771,25 +3793,9 @@
 <item>
 <title><![CDATA[Court schedule]]></title>
 <dc:creator><![CDATA[clerk]]></dc:creator>
-<content:encoded><![CDATA[<!-- wp:paragraph -->
-<p>The court schedule (daily docket) lists public hearings by courtroom, judge and case type. Confidential case types, such as juvenile, adoption and mental health cases, are not shown.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph -->
-<p><em>Connect this page to your court’s docket system, or embed your existing calendar search here.</em></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/services/get-help-with-papers-i-was-served/find-my-court-date/">Find my court date</a></div>
-<!-- /wp:button -->
-
-<!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/services/search-records-and-get-copies/court-case-search/">Court case search</a></div>
-<!-- /wp:button -->
-
-</div>
-<!-- /wp:buttons -->
+<content:encoded><![CDATA[<!-- wp:html -->
+<div class="sf-embed" data-route="docket"><p><a href="/court-schedule/">Loading…</a></p></div>
+<!-- /wp:html -->
 
 ]]></content:encoded>
 <excerpt:encoded><![CDATA[]]></excerpt:encoded>
@@ -18568,6 +18574,29 @@
 <wp:post_password><![CDATA[]]></wp:post_password>
 <wp:is_sticky>0</wp:is_sticky>
 <category domain="category" nicename="news-release"><![CDATA[News release]]></category><category domain="category" nicename="finance"><![CDATA[Finance]]></category><category domain="category" nicename="transparency"><![CDATA[Transparency]]></category>
+</item>
+<item>
+<title><![CDATA[Financial transparency]]></title>
+<dc:creator><![CDATA[clerk]]></dc:creator>
+<content:encoded><![CDATA[<!-- wp:html -->
+<div class="sf-embed" data-route="transparency"><p><a href="/court-schedule/">Loading…</a></p></div>
+<!-- /wp:html -->
+
+]]></content:encoded>
+<excerpt:encoded><![CDATA[]]></excerpt:encoded>
+<wp:post_id>1238</wp:post_id>
+<wp:post_date><![CDATA[2026-11-26 16:38:00]]></wp:post_date>
+<wp:post_date_gmt><![CDATA[2026-11-26 16:38:00]]></wp:post_date_gmt>
+<wp:comment_status><![CDATA[closed]]></wp:comment_status>
+<wp:ping_status><![CDATA[closed]]></wp:ping_status>
+<wp:post_name><![CDATA[transparency]]></wp:post_name>
+<wp:status><![CDATA[publish]]></wp:status>
+<wp:post_parent>1008</wp:post_parent>
+<wp:menu_order>0</wp:menu_order>
+<wp:post_type><![CDATA[page]]></wp:post_type>
+<wp:post_password><![CDATA[]]></wp:post_password>
+<wp:is_sticky>0</wp:is_sticky>
+
 </item>
 <item>
 <title><![CDATA[What would you like to do?]]></title>

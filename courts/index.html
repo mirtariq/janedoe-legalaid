@@ -616,7 +616,7 @@ html:not([lang=en]) .navbar.one nav a,html:not([lang=en]) .navbar.one .megabtn,h
 .nav2 .achips button:hover{background:#ffffff1f}
 .nav2 .anote{color:#c5d6ea;font-size:13px;text-align:center;margin:10px auto 0}
 .aboutmore{margin:28px 0 0}
-</style>
+.embed .navbar,.embed .hol,.embed footer,.embed #chatpane,.embed .qx,.embed #home,.embed .crumb,.embed .skip{display:none!important}.embed body{background:transparent}.embed #deptview>section:first-child{padding-top:8px}.embed #deptview>section:first-child .wrap>h2:first-of-type{display:none}</style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="hatchf" patternUnits="userSpaceOnUse" width="2.4" height="2.4" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2.4" stroke="#9fc4ea" stroke-width=".9"/></pattern><pattern id="hatch3" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" style="stroke:var(--navy)" stroke-width="1"/></pattern><pattern id="hatch" patternUnits="userSpaceOnUse" width="2.6" height="2.6" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="2.6" stroke-width="1"/></pattern></defs></svg>
@@ -1808,6 +1808,12 @@ const route=()=>{const k=location.hash.slice(1);
   else if(k==='departments'||k.startsWith('dept-')){const x=DEPTS.find(y=>'dept-'+y.id===k);dv.innerHTML=x?deptPage(x):deptIndex();home.hidden=true;dv.hidden=false;window.scrollTo(0,0);links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#departments'));document.title=(x?x.n+' · ':'Departments · ')+'St. Florian County Clerk';}
   else{const was=home.hidden;home.hidden=false;dv.hidden=true;document.title='St. Florian County Clerk';if(k){const t=document.getElementById(k);if(t)t.scrollIntoView();}else if(was)window.scrollTo(0,0);}};
 addEventListener('hashchange',route);route();
+if(/[?&]embed=1/.test(location.search)){document.documentElement.classList.add('embed');
+ addEventListener('storage',e=>{if(e.key==='sfLang'&&e.newValue)setLang(e.newValue);});
+ const post=()=>{try{parent.postMessage({sfH:Math.ceil(document.getElementById('deptview').getBoundingClientRect().height)+8},'*');}catch(_){}};
+ new ResizeObserver(post).observe(document.getElementById('deptview'));setTimeout(post,300);setTimeout(post,1500);
+ document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const r=a.getAttribute('href').slice(1);if(!r||r===location.hash.slice(1))return;
+  if(r==='docket'||r==='docket-tomorrow'||r==='transparency')return;e.preventDefault();e.stopPropagation();parent.postMessage({sfNav:r},'*');},true);}
 
 }
 
