@@ -55,6 +55,10 @@
 <h2 class="wp-block-heading sf-ask">What would you like to do?</h2>
 <!-- /wp:heading -->
 
+<!-- wp:html -->
+<div class="sf-ask-mount"></div>
+<!-- /wp:html -->
+
 </div>
 <!-- /wp:group -->
 
@@ -1294,97 +1298,9 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"sf-band sf-grey","align":"full","layout":{"type":"constrained","contentSize":"1180px"}} -->
-<div class="wp-block-group alignfull sf-band sf-grey"><!-- wp:heading -->
-<h2 class="wp-block-heading">Upcoming events</h2>
-<!-- /wp:heading -->
-
-<!-- wp:group {"className":"sf-cards-grid","layout":{"type":"grid","columnCount":3,"minimumColumnWidth":null}} -->
-<div class="wp-block-group sf-cards-grid"><!-- wp:group {"className":"sf-card"} -->
-<div class="wp-block-group sf-card"><!-- wp:paragraph -->
-<p><strong>December 5, 2026</strong> · 8 a.m. to noon</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><a href="/events/license-reinstatement/">License reinstatement event</a></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>Set up a payment plan for unpaid court fines and start reinstating a suspended driver license in one visit.</p>
-<!-- /wp:paragraph -->
-
-</div>
-<!-- /wp:group -->
-
-<!-- wp:group {"className":"sf-card"} -->
-<div class="wp-block-group sf-card"><!-- wp:paragraph -->
-<p><strong>December 12, 2026</strong> · 9 a.m. to 1 p.m.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><a href="/events/passport-saturday/">Passport Saturday</a></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>Apply for a passport without taking time off work. Walk-ins welcome as time allows.</p>
-<!-- /wp:paragraph -->
-
-</div>
-<!-- /wp:group -->
-
-<!-- wp:group {"className":"sf-card"} -->
-<div class="wp-block-group sf-card"><!-- wp:paragraph -->
-<p><strong>December 24, 2026</strong> · All day</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><a href="/events/christmas/">Offices closed for Christmas</a></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>Offices close Thursday, December 24, and Friday, December 25. Online services stay open.</p>
-<!-- /wp:paragraph -->
-
-</div>
-<!-- /wp:group -->
-
-<!-- wp:group {"className":"sf-card"} -->
-<div class="wp-block-group sf-card"><!-- wp:paragraph -->
-<p><strong>January 21, 2027</strong> · 6 to 8 p.m.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><a href="/events/citizens-academy/">Citizens’ academy: inside the courthouse</a></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>A free evening session on how cases move through the courts and what the Clerk’s office does.</p>
-<!-- /wp:paragraph -->
-
-</div>
-<!-- /wp:group -->
-
-<!-- wp:group {"className":"sf-card"} -->
-<div class="wp-block-group sf-card"><!-- wp:paragraph -->
-<p><strong>February 10, 2027</strong> · 5:30 to 7 p.m.</p>
-<!-- /wp:paragraph -->
-
-<!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading"><a href="/events/small-claims-workshop/">Small claims workshop</a></h3>
-<!-- /wp:heading -->
-
-<!-- wp:paragraph -->
-<p>Learn how to file or respond to a small claims case, with time for questions.</p>
-<!-- /wp:paragraph -->
-
-</div>
-<!-- /wp:group -->
-
-</div>
-<!-- /wp:group -->
-
-<!-- wp:paragraph -->
-<p class="sf-more"><a href="/events/">All events</a></p>
-<!-- /wp:paragraph -->
+<div class="wp-block-group alignfull sf-band sf-grey"><!-- wp:html -->
+<div class="sf-nhead"><h2 class="wp-block-heading">Upcoming events</h2><a class="sf-nall" href="/events/">All events ›</a></div><div class="sf-evrow"><a class="sf-evcard" href="/events/license-reinstatement/"><span class="sf-evbig"><b>5</b>Dec<small>Sat</small></span><span class="sf-evbody"><span class="sf-ncat">Service event</span><b>License reinstatement event</b><span>Set up a payment plan for unpaid court fines and start reinstating a suspended driver license in one visit.</span><small>8 a.m. to noon · Main Courthouse</small></span></a><a class="sf-evcard" href="/events/passport-saturday/"><span class="sf-evbig"><b>12</b>Dec<small>Sat</small></span><span class="sf-evbody"><span class="sf-ncat">Service event</span><b>Passport Saturday</b><span>Apply for a passport without taking time off work. Walk-ins welcome as time allows.</span><small>9 a.m. to 1 p.m. · Administration Building</small></span></a><a class="sf-evcard" href="/events/christmas/"><span class="sf-evbig"><b>24</b>Dec<small>Thu</small></span><span class="sf-evbody"><span class="sf-ncat">Closure</span><b>Offices closed for Christmas</b><span>Offices close Thursday, December 24, and Friday, December 25. Online services stay open.</span><small>All day · All Clerk’s offices</small></span></a></div>
+<!-- /wp:html -->
 
 </div>
 <!-- /wp:group -->
