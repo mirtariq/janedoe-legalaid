@@ -873,6 +873,10 @@ html.a11y-readmode-open body { overflow:hidden; }
 .dpgrid{display:grid;grid-template-columns:1.3fr 1fr;gap:28px}.dpgrid .cvline{border-top:0;margin-top:0;padding-top:0}.dpgrid .qrmini{width:96px;height:96px}
 @media(max-width:800px){.dpgrid{grid-template-columns:1fr}}
 .dpgrid input{width:100%;min-height:48px;font:16px "Source Sans 3",sans-serif;padding:8px 12px;border:1.5px solid var(--line);border-radius:3px;background:var(--card);color:var(--body)}.dpgrid .dlinks a::before{content:none}
+
+/* option links render as outlined buttons on hover */
+.tpg a,.mitem{border:2px solid transparent;border-radius:6px;padding:5px 10px;margin:1px 0 1px -12px;transition:border-color .12s ease,box-shadow .12s ease,background-color .12s ease}
+.tpg a:hover,.tpg a:focus-visible,.mitem:hover,.mitem:focus-visible{text-decoration:none!important;border-color:var(--btnline);background:rgba(159,196,234,.16);box-shadow:var(--btnglow);outline:none}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
