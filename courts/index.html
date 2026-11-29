@@ -891,6 +891,8 @@ html.a11y-readmode-open body { overflow:hidden; }
 
 /* expanding panel uses the Questions band background */
 .tpanel{background:var(--band)!important}
+
+.roleclerk{margin:34px 0 40px}.roleclerk h3{font-size:30px;margin-top:0}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1784,6 +1786,10 @@ const rolePage=()=>`<section class="band"><div class="wrap"><p class="crumb"><a 
  <div class="rolehead"><div><h2>The Clerk’s role and job</h2>
  <p class="lede">The Clerk of the Circuit Court and Comptroller is an independently elected constitutional officer with close to 1,000 duties set by the Florida Constitution, state law, court rules and county ordinances. The office has one purpose: to protect public records and safeguard public money.</p><p>The work is done through <a href="#departments">23 departments</a>.</p></div>
  <aside class="rolefacts"><div><b>Since 1838</b><span>The office dates back to Florida’s first constitution</span></div><div><b>4 years</b><span>Term of office, elected countywide by the voters</span></div><div><b>5 roles</b><span>Court clerk, recorder, clerk to the Board, comptroller and auditor</span></div></aside></div>
+ <div class="clerk roleclerk"><figure class="frame clerkpic"><img src="${(document.querySelector('.heroclerk img')||{}).src||''}" alt="Clerk Eleanor M. Hart" width="280" height="350"><figcaption>Eleanor M. Hart<span>Clerk of the Circuit Court &amp; Comptroller</span></figcaption></figure>
+ <div><h3>Meet the Clerk</h3><p class="lede">Thank you for visiting. Whether you are here for a court case, a public record or jury service, our team is ready to help.</p>
+ <p>Clerk Eleanor M. Hart was elected in 2020 and re-elected in 2024. Before taking office she served as a deputy clerk in the family and civil divisions, where she launched the county’s first walk-in self-help desk. Her priorities are plain-language service, online access to records, and careful stewardship of public funds.</p>
+ <p>“Every person who comes to the courthouse, with a lawyer or without one, deserves clear information and a respectful welcome. This website is one more way we keep that promise.”</p><p class="sig">Eleanor M. Hart</p><p><a href="#clerk">Meet the Clerk and the leadership team ›</a></p></div></div>
  <h3>Where the office’s authority comes from</h3>
  <div class="two"><div><h4>Florida Constitution</h4><p>Article V, section 16 creates a Clerk of the Circuit Court in every county. Article VIII, section 1(d) makes the Clerk the ex officio clerk of the Board of County Commissioners, auditor, recorder and custodian of all county funds, unless a county charter or special law assigns those duties elsewhere.</p></div>
  <div><h4>Florida Statutes and court rules</h4><p>Chapter 28 of the Florida Statutes sets out the Clerk’s court duties. Other laws cover recording, public records, county finance and investments. Court rules and the chief judge’s administrative orders add more duties in the courtroom.</p></div></div>
