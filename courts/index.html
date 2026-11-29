@@ -893,6 +893,21 @@ html.a11y-readmode-open body { overflow:hidden; }
 .tpanel{background:var(--band)!important}
 
 .roleclerk{margin:34px 0 40px}.roleclerk h3{font-size:30px;margin-top:0}
+
+.ctnote{margin:-4px 0 12px;color:var(--muted)}.ctnote a{color:var(--ink)}
+.ctlocs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ctloc{border:1.5px solid var(--line);border-radius:8px;padding:16px 18px;background:var(--card);display:flex;flex-direction:column}
+.ctloc h4{margin:0 0 6px;font-size:18px}.ctloc h4 a,.ctloc p a{color:var(--ink);text-decoration-color:var(--btnline);text-underline-offset:3px}.ctloc p{margin:0 0 8px}.cthr{font-size:14px;color:var(--muted)}
+.lsvc{list-style:none;margin:auto 0 0;padding:8px 0 0;display:flex;flex-wrap:wrap;gap:6px}
+.lsvc a{display:flex;width:38px;height:38px;align-items:center;justify-content:center;border:2px solid var(--btnline);border-radius:8px;color:var(--ink)}
+.lsvc a:hover,.lsvc a:focus-visible{background:rgba(159,196,234,.16);box-shadow:var(--btnglow)}
+.lsvc svg,.lsi svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.lslegend{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 36px}
+.lslegend li{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-bottom:1px solid var(--line);scroll-margin-top:90px}
+.lslegend li.lsflash{background:rgba(159,196,234,.2);transition:background .3s}
+.lsi{flex:none;display:flex;width:38px;height:38px;align-items:center;justify-content:center;border:2px solid var(--btnline);border-radius:8px;color:var(--ink)}
+.lslegend b a{color:var(--ink);text-decoration-color:var(--btnline);text-underline-offset:3px}.lslegend small{display:block;color:var(--muted);font-size:14px}.lswhere{font-size:13px!important;margin-top:2px}
+@media(max-width:900px){.ctlocs,.lslegend{grid-template-columns:1fr}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -1963,6 +1978,26 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-dkday]');i
 document.addEventListener('input',e=>{if(e.target.id==='dkq'){DK.q=e.target.value;dkList();}});
 document.addEventListener('change',e=>{if(e.target.id==='dkloc'){DK.loc=e.target.value;dkList();}if(e.target.id==='dkdiv'){DK.div=e.target.value;dkList();}});
 
+const LSI={
+ court:["Court hearings","Circuit and county court hearings and the courtroom clerks","#docket",'<path d="M3 9.5 12 4l9 5.5z"/><path d="M3 9.5h18M5.5 10v8M9.5 10v8M14.5 10v8M18.5 10v8M3.5 18.5h17M2.5 21h19"/>'],
+ family:["Family","Divorce, custody, child support and injunctions for protection","#svc-dissolution-of-marriage-divorce",'<circle cx="7" cy="6" r="2.3"/><circle cx="17" cy="6" r="2.3"/><circle cx="12" cy="12" r="1.8"/><path d="M3.5 20v-5a3.5 3.5 0 0 1 7 0v5M13.5 20v-5a3.5 3.5 0 0 1 7 0v5M10 20v-2.5a2 2 0 0 1 4 0V20"/>'],
+ probate:["Probate and guardianship","Estates, wills, guardianship and mental health petitions","#svc-probate-of-an-estate",'<path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 11h6M10 14h6"/><circle cx="11" cy="18" r="1.6"/>'],
+ civil:["Civil and small claims","Lawsuits, small claims, evictions and foreclosures","#svc-small-claims-up-to-8-000",'<path d="M12 4v16M7 20h10M5 7h14"/><path d="M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>'],
+ selfhelp:["Self-help center","Help with forms and procedures for people without a lawyer","#svc-self-help-center",'<circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/><path d="M6 6l3.5 3.5M18 6l-3.5 3.5M6 18l3.5-3.5M18 18l-3.5-3.5"/>'],
+ criminal:["Criminal","Criminal cases, bonds and criminal records","#svc-pay-criminal-fines-costs-and-restitution",'<path d="M13.5 4.5l6 6M11 7l6 6M8.5 9.5l5 5M15 10l-8 8M4 20h7"/>'],
+ traffic:["Traffic","Traffic tickets, hearings and driver license help","#svc-pay-a-traffic-ticket",'<path d="M4 15v-3l2-5h12l2 5v3z"/><path d="M4 15v3h3v-3M17 15v3h3v-3M4 12h16"/><circle cx="7.5" cy="13.5" r=".6"/><circle cx="16.5" cy="13.5" r=".6"/>'],
+ payments:["Payments","Pay fines, fees, court costs and child support","#svc-make-a-payment",'<rect x="2.5" y="5.5" width="19" height="13" rx="2"/><path d="M2.5 9.5h19M6 15h4"/>'],
+ recording:["Recording","Deeds, mortgages and official records","#svc-record-a-document",'<path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11M9 8h6"/>'],
+ marriage:["Marriage licenses","Marriage licenses, ceremonies and domestic partnerships","#svc-apply-for-a-marriage-license",'<circle cx="9" cy="14" r="5"/><circle cx="15" cy="14" r="5"/><path d="M10 5l2-2 2 2-2 2z"/>'],
+ passports:["Passports","Passport applications, by appointment","#svc-book-a-passport-appointment",'<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3.2"/><path d="M8.8 10h6.4M12 6.8c1.2 1.6 1.2 4.8 0 6.4M12 6.8c-1.2 1.6-1.2 4.8 0 6.4M9 17h6"/>'],
+ finance:["County finance","Comptroller, county payments to vendors and financial reports","#transparency",'<path d="M4 20h16M6 17v-5M10 17V8M14 17v-7M18 17V5"/>'],
+ juvenile:["Juvenile","Juvenile delinquency and dependency cases","#dept-juvenile",'<circle cx="12" cy="6" r="2.6"/><path d="M8 21v-5l-2-3 3-3h6l3 3-2 3v5M10 21v-3h4v3"/>']};
+const LOCSVC={main:["court","family","probate","civil","selfhelp"],justice:["court","criminal","traffic","payments"],admin:["recording","marriage","passports","finance"],north:["court","civil","traffic","payments","passports"],west:["payments","marriage","recording"],juvenile:["court","juvenile"]};
+const lsIco=k=>`<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${LSI[k][3]}</svg>`;
+const contactLocs=()=>`<h3 class="cth" id="ct-locations">Locations</h3><p class="ctnote">Icons show what each location handles. <a href="#ct-legend">What the icons mean ›</a></p>
+ <div class="ctlocs">${LOCS.map(l=>`<div class="ctloc"><h4><a href="#office-${l.id}">${l.n}</a></h4><p>${l.a}, ${l.town}<br><a href="tel:+1${l.p.replace(/\D/g,'')}">${l.p}</a></p><p class="cthr">${l.hr}</p><ul class="lsvc" aria-label="Services at ${l.n}">${(LOCSVC[l.id]||[]).map(k=>`<li title="${LSI[k][0]}"><a href="#ls-${k}" aria-label="${LSI[k][0]}">${lsIco(k)}</a></li>`).join('')}</ul></div>`).join('')}</div>
+ <h3 class="cth" id="ct-legend">What the icons mean</h3><ul class="lslegend">${Object.keys(LSI).map(k=>`<li id="ls-${k}"><span class="lsi">${lsIco(k)}</span><span><b><a href="${LSI[k][2]}">${LSI[k][0]}</a></b><small>${LSI[k][1]}</small><small class="lswhere">${LOCS.filter(l=>(LOCSVC[l.id]||[]).includes(k)).map(l=>l.n).join(' · ')}</small></span></li>`).join('')}</ul>`;
+document.addEventListener('click',e=>{const x=e.target.closest('a[href^="#ls-"],a[href^="#ct-"]');if(!x)return;const t=document.getElementById(x.getAttribute('href').slice(1));if(!t)return;e.preventDefault();e.stopImmediatePropagation();t.scrollIntoView({behavior:'smooth',block:'start'});if(t.tagName==='LI'){t.classList.add('lsflash');setTimeout(()=>t.classList.remove('lsflash'),1600);}},true);
 const contactPage=()=>`<section class="band"><div class="wrap"><p class="crumb"><a href="#top">Home</a> › Contact us</p>
  <h2>Contact us</h2><p class="lede">Reach the Clerk’s office by phone, email, chat or in person. Staff can explain procedures and forms, but can’t give legal advice.</p>
  <div class="ctgrid">
@@ -1975,6 +2010,7 @@ const contactPage=()=>`<section class="band"><div class="wrap"><p class="crumb">
  </div>
  <h3 class="cth">Call a department directly</h3>
  <ul class="ctdeps">${DEPTS.map(d=>`<li><a href="#dept-${d.id}">${d.n}</a><a class="ctph" href="tel:+1555010${d.ext}">(555) 010-${d.ext}</a></li>`).join('')}</ul>
+ ${contactLocs()}
  <h3 class="cth">Other contacts</h3>
  <ul class="ctdeps"><li><span>News media</span><a class="ctph" href="mailto:communications@stflorianclerk.example">communications@stflorianclerk.example</a></li><li><a href="#svc-public-records-request">Public records requests</a><a class="ctph" href="#svc-public-records-request">Request online ›</a></li><li><a href="#svc-request-a-court-interpreter">Court interpreters</a><a class="ctph" href="mailto:interpreters@stflorian.example">interpreters@stflorian.example</a></li><li><a href="#svc-customer-survey">Tell us how we did</a><a class="ctph" href="#svc-customer-survey">Customer survey ›</a></li></ul>
 </div></section>`;
@@ -2271,7 +2307,7 @@ if(/[?&]embed=1/.test(location.search)){document.documentElement.classList.add('
  const post=()=>{try{parent.postMessage({sfH:Math.ceil(document.getElementById('deptview').getBoundingClientRect().height)+8},'*');}catch(_){}};
  new ResizeObserver(post).observe(document.getElementById('deptview'));setTimeout(post,300);setTimeout(post,1500);
  document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const r=a.getAttribute('href').slice(1);if(!r||r===location.hash.slice(1))return;
-  if(r==='docket'||r==='docket-tomorrow'||r==='transparency'||r==='forms'||r.startsWith('forms-'))return;e.preventDefault();e.stopPropagation();parent.postMessage({sfNav:r},'*');},true);}
+  if(r==='docket'||r==='docket-tomorrow'||r==='transparency'||r==='forms'||r.startsWith('forms-')||r.startsWith('ls-')||r.startsWith('ct-'))return;e.preventDefault();e.stopPropagation();parent.postMessage({sfNav:r},'*');},true);}
 
 }
 
