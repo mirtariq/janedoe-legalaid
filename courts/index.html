@@ -2066,8 +2066,7 @@ const QRSVG='<svg viewBox="0 0 37 37" shape-rendering="crispEdges" role="img" ar
 /* merge Pay online, Skip the line and Find a form into the task cards */
 {const cards=document.getElementById('cards');if(cards){const pi=CATS.findIndex(c=>c.t==='Pay online'),pay=document.getElementById('card'+pi),after=document.getElementById('card-docket')||cards.firstChild;
  const L=(arr)=>`<ul class="clinks">${arr.map(([t,h])=>`<li><a href="${h}">${t}</a></li>`).join('')}</ul>`;
- if(pay){pay.classList.add('cpay');pay.querySelector('p').insertAdjacentHTML('afterend',L([["Traffic ticket","#svc-pay-a-traffic-ticket"],["Court fines, fees and costs","#svc-make-a-payment"],["Child support","#svc-child-support-and-alimony-payments"],["How much do I owe?","#svc-how-much-do-i-owe"]]));
-  pay.querySelector('.ctl').insertAdjacentHTML('afterbegin','<a class="btn" href="#svc-make-a-payment">Pay now ›</a>');after.after(pay);}
+ if(pay){pay.classList.add('cpay');after.after(pay);}
 
 }}
 
