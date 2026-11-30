@@ -2397,7 +2397,7 @@ setLang(LANG);
 (function () {
 	'use strict';
 	var KEY = 'sfA11y';
-	var DEF = { fs: 0, zoom: 0, lh: 0, ls: 0, txt: '', ttl: '', bg: '' };
+	var DEF = { fs: 0, zoom: 0, lh: 0, ls: 0, txt: '', ttl: '', bg: '', mode: 'dark' };
 	var S = {};
 	try { S = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { S = {}; }
 	function get(k) { return S[k] !== undefined ? S[k] : (DEF[k] !== undefined ? DEF[k] : false); }
