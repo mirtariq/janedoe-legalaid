@@ -1405,7 +1405,7 @@
 <div class="sfx"><section class="band grey" id="sfx-locations">
   <div class="wrap">
     <div class="nhead"><h2>Court locations</h2><a class="nall" href="/locations/">Visiting the courthouse ›</a></div>
-    <p class="lede">Six Clerk’s offices across St. Florian County, with their hours. Select a number on the map to find an office.</p>
+    <p class="lede">Six Clerk’s offices serve St. Florian County, each with its own hours and services. Select a number on the map, or see <a href="/contact/">Contact &amp; Locations</a> for addresses, phone numbers and what each office handles.</p>
     <div class="locwrap"><div class="locmap" id="locmap"><svg viewBox="0 0 420 380" role="img" aria-labelledby="maptitle"><title id="maptitle">Map of St. Florian County showing towns and Clerk’s office locations</title>
  <rect width="420" height="380" class="sea"></rect>
  <path class="land" d="M40 40 L345 32 L352 70 L340 110 L350 150 L338 190 L346 230 L330 270 L322 320 L300 352 L60 352 L48 300 L56 250 L36 200 L50 150 L38 100 Z"></path>
@@ -1422,7 +1422,7 @@
 <div class="sfx"><section class="band" id="sfx-visit">
   <div class="wrap">
     <h2>Visiting the courthouse</h2>
-    <p class="lede">Plan ahead so you arrive on time and ready for your hearing.</p>
+    <p class="lede">Plan ahead so you arrive on time and ready for your hearing, allowing extra time for security screening and parking. For each office’s address, hours and phone number, see <a href="/contact/">Contact &amp; Locations</a>.</p>
     <div class="two">
       <div><h3>Security screening</h3><p>Everyone passes through security at the entrance. Allow at least 30 minutes, and leave weapons, sharp objects and large bags at home.</p><a class="vmore" href="/services/work-on-my-court-case/what-to-bring-to-court/">Details ›</a></div>
       <div><h3>Parking and directions</h3><p>The courthouse is at 100 Courthouse Square. Public parking is available in the county garage across the street.</p><a class="vmore" href="/services/respond-to-jury-duty/parking-and-directions/">Details ›</a></div>
